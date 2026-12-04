@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300" role="img" aria-labelledby="title desc">
+<title id="title">Downloads per release</title>
+<desc id="desc">Downloads per release: 1 release, stacked by group.</desc>
+<style>.gs-rise{animation:gs-rise 1.1s ease-out backwards;transform-box:fill-box;transform-origin:bottom}@keyframes gs-rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}.gs-fade{animation:gs-fade .5s ease-out backwards}@keyframes gs-fade{from{opacity:0}to{opacity:1}}@media (prefers-reduced-motion: reduce){.gs-rise,.gs-fade{animation:none!important}}</style>
+<rect x="0.5" y="0.5" width="799" height="299" rx="12" fill="#1a1a19" stroke="#33343a"/>
+<g font-family='"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif' font-size="11" fill="#c3c2b7" style="font-variant-numeric:tabular-nums">
+<text x="24" y="32" fill="#f0efec" font-size="16" font-weight="600">Downloads per release</text>
+<text x="24.0" y="50.0" fill="#a09f98" font-size="12">One column per release, stacked by group</text>
+<circle cx="565.2" cy="28.0" r="4" fill="#4189ea"/>
+<text x="575.2" y="32.0" fill="#c3c2b7" font-size="12">Desktop app</text>
+<circle cx="676.4" cy="28.0" r="4" fill="#dd5f2f"/>
+<text x="686.4" y="32.0" fill="#c3c2b7" font-size="12">CLI</text>
+<circle cx="730.0" cy="28.0" r="4" fill="#1c9f74"/>
+<text x="740.0" y="32.0" fill="#c3c2b7" font-size="12">Other</text>
+<line x1="60.0" x2="776.0" y1="252.0" y2="252.0" stroke="#33343a"/>
+<text x="50.0" y="256.0" fill="#a09f98" text-anchor="end">0</text>
+<line x1="60.0" x2="776.0" y1="205.3" y2="205.3" stroke="#2a2b2e"/>
+<text x="50.0" y="209.3" fill="#a09f98" text-anchor="end">1</text>
+<line x1="60.0" x2="776.0" y1="158.7" y2="158.7" stroke="#2a2b2e"/>
+<text x="50.0" y="162.7" fill="#a09f98" text-anchor="end">2</text>
+<line x1="60.0" x2="776.0" y1="112.0" y2="112.0" stroke="#2a2b2e"/>
+<text x="50.0" y="116.0" fill="#a09f98" text-anchor="end">3</text>
+<g class="gs-fade" style="animation-delay:1600ms"><line x1="60.0" x2="60.0" y1="96.0" y2="252.0" stroke="#33343a" stroke-width="1"><title>v23.0.0 Volume versions and Japanese</title></line><circle cx="60.0" cy="96.0" r="2.5" fill="#a09f98"/><text x="67.0" y="100.0" fill="#c3c2b7">v23.0.0 Volume versions and Japanese</text></g>
+<g class="gs-rise"><path d="M406.0 252.0V159.7H430.0V252.0Z" fill="#4189ea"><title>v26.0.0, Desktop app: 2</title></path><path d="M406.0 157.7V116.0Q406.0 112.0 410.0 112.0H426.0Q430.0 112.0 430.0 116.0V157.7Z" fill="#1c9f74"><title>v26.0.0, Other: 1</title></path></g>
+<g class="gs-fade" style="animation-delay:1600ms"><text x="418.0" y="104.0" fill="#f0efec" text-anchor="middle" font-size="12" font-weight="600">3</text></g>
+<text x="418.0" y="272.0" fill="#a09f98" text-anchor="middle">v26.0.0</text>
+</g>
+</svg>
