@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300" role="img" aria-labelledby="title desc">
 <title id="title">Total downloads over time</title>
-<desc id="desc">Total downloads over time: Desktop app 2, CLI 0, Other 1 on 2026-12-11.</desc>
+<desc id="desc">Total downloads over time: Desktop app 2, CLI 0, Other 1 on 2026-12-12.</desc>
 <style>.gs-wipe{animation:gs-wipe 1.2s linear backwards}@keyframes gs-wipe{from{clip-path:inset(-9px 100% -9px 0)}to{clip-path:inset(-9px -9px -9px -9px)}}.gs-fade{animation:gs-fade .5s ease-out backwards}@keyframes gs-fade{from{opacity:0}to{opacity:1}}@media (prefers-reduced-motion: reduce){.gs-wipe,.gs-fade{animation:none!important}}</style>
 <rect x="0.5" y="0.5" width="799" height="299" rx="12" fill="#fcfcfb" stroke="#dcdedf"/>
 <g font-family='"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif' font-size="11" fill="#52514e" style="font-variant-numeric:tabular-nums">
@@ -19,31 +19,32 @@
 <line x1="60.0" x2="776.0" y1="112.0" y2="112.0" stroke="#e8eaeb"/>
 <text x="50.0" y="116.0" fill="#6f6e69" text-anchor="end">2</text>
 <text x="60.0" y="272.0" fill="#6f6e69">Nov 20</text>
-<text x="776.0" y="272.0" fill="#6f6e69" text-anchor="end">Dec 11</text>
-<g class="gs-wipe"><path d="M60.0 246.8L537.3 112.0" fill="none" stroke="#2a6ddc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/><path d="M537.3 112.0L776.0 112.0" fill="none" stroke="#2a6ddc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M60.0 252.0L537.3 252.0" fill="none" stroke="#e5642e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/><path d="M537.3 252.0L776.0 252.0" fill="none" stroke="#e5642e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M60.0 249.4L537.3 182.0" fill="none" stroke="#0d9683" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/><path d="M537.3 182.0L776.0 182.0" fill="none" stroke="#0d9683" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
-<g class="gs-fade" style="animation-delay:1600ms"><line x1="332.8" x2="332.8" y1="96.0" y2="252.0" stroke="#6f6e69" stroke-width="1" stroke-dasharray="3 3"><title>2026-11-28: posted on r/mangapiracy</title></line><text x="338.8" y="100.0" fill="#52514e">posted on r/mangapiracy</text><line x1="332.8" x2="332.8" y1="96.0" y2="252.0" stroke="#6f6e69" stroke-width="1" stroke-dasharray="3 3"><title>2026-11-28: posted on r/coolgithubprojects</title></line><text x="326.8" y="100.0" fill="#52514e" text-anchor="end">posted on r/coolgithubprojects</text><line x1="401.0" x2="401.0" y1="112.0" y2="252.0" stroke="#6f6e69" stroke-width="1" stroke-dasharray="3 3"><title>2026-11-30: posted on r/BestGithubRepos</title></line></g>
-<g class="gs-fade" style="animation-delay:1600ms"><line x1="537.3" x2="537.3" y1="112.0" y2="252.0" stroke="#6f6e69" stroke-width="1"><title>Measured from 2026-12-04</title></line><text x="543.3" y="246.0" fill="#6f6e69" text-anchor="start" font-size="11" font-weight="400" stroke="#fcfcfb" stroke-width="3" paint-order="stroke">Measured from Dec 4</text><circle cx="776.0" cy="112.0" r="4" fill="#2a6ddc" stroke="#fcfcfb" stroke-width="2"><title>2026-12-11: Desktop app 2</title></circle><text x="768.0" y="122.0" fill="#0b0b0b" text-anchor="end" font-size="13" font-weight="600" stroke="#fcfcfb" stroke-width="3" paint-order="stroke">2</text><circle cx="776.0" cy="252.0" r="4" fill="#e5642e" stroke="#fcfcfb" stroke-width="2"><title>2026-12-11: CLI 0</title></circle><text x="768.0" y="242.0" fill="#0b0b0b" text-anchor="end" font-size="13" font-weight="600" stroke="#fcfcfb" stroke-width="3" paint-order="stroke">0</text><circle cx="776.0" cy="182.0" r="4" fill="#0d9683" stroke="#fcfcfb" stroke-width="2"><title>2026-12-11: Other 1</title></circle><text x="768.0" y="172.0" fill="#0b0b0b" text-anchor="end" font-size="13" font-weight="600" stroke="#fcfcfb" stroke-width="3" paint-order="stroke">1</text></g>
-<rect x="60.0" y="112" width="17.0" height="140" fill-opacity="0"><title>2026-11-20: Desktop app 0, CLI 0, Other 0 (estimated)</title></rect>
-<rect x="77.0" y="112" width="34.1" height="140" fill-opacity="0"><title>2026-11-21: Desktop app 0, CLI 0, Other 0 (estimated)</title></rect>
-<rect x="111.1" y="112" width="34.1" height="140" fill-opacity="0"><title>2026-11-22: Desktop app 0, CLI 0, Other 0 (estimated)</title></rect>
-<rect x="145.2" y="112" width="34.1" height="140" fill-opacity="0"><title>2026-11-23: Desktop app 0, CLI 0, Other 0 (estimated)</title></rect>
-<rect x="179.3" y="112" width="34.1" height="140" fill-opacity="0"><title>2026-11-24: Desktop app 1, CLI 0, Other 0 (estimated)</title></rect>
-<rect x="213.4" y="112" width="34.1" height="140" fill-opacity="0"><title>2026-11-25: Desktop app 1, CLI 0, Other 0 (estimated)</title></rect>
-<rect x="247.5" y="112" width="34.1" height="140" fill-opacity="0"><title>2026-11-26: Desktop app 1, CLI 0, Other 0 (estimated)</title></rect>
-<rect x="281.6" y="112" width="34.1" height="140" fill-opacity="0"><title>2026-11-27: Desktop app 1, CLI 0, Other 1 (estimated)</title></rect>
-<rect x="315.7" y="112" width="34.1" height="140" fill-opacity="0"><title>2026-11-28: Desktop app 1, CLI 0, Other 1 (estimated)</title></rect>
-<rect x="349.8" y="112" width="34.1" height="140" fill-opacity="0"><title>2026-11-29: Desktop app 1, CLI 0, Other 1 (estimated)</title></rect>
-<rect x="383.9" y="112" width="34.1" height="140" fill-opacity="0"><title>2026-11-30: Desktop app 1, CLI 0, Other 1 (estimated)</title></rect>
-<rect x="418.0" y="112" width="34.1" height="140" fill-opacity="0"><title>2026-12-01: Desktop app 2, CLI 0, Other 1 (estimated)</title></rect>
-<rect x="452.1" y="112" width="34.1" height="140" fill-opacity="0"><title>2026-12-02: Desktop app 2, CLI 0, Other 1 (estimated)</title></rect>
-<rect x="486.2" y="112" width="34.1" height="140" fill-opacity="0"><title>2026-12-03: Desktop app 2, CLI 0, Other 1 (estimated)</title></rect>
-<rect x="520.3" y="112" width="34.1" height="140" fill-opacity="0"><title>2026-12-04: Desktop app 2, CLI 0, Other 1</title></rect>
-<rect x="554.4" y="112" width="34.1" height="140" fill-opacity="0"><title>2026-12-05: Desktop app 2, CLI 0, Other 1</title></rect>
-<rect x="588.5" y="112" width="34.1" height="140" fill-opacity="0"><title>2026-12-06: Desktop app 2, CLI 0, Other 1</title></rect>
-<rect x="622.6" y="112" width="34.1" height="140" fill-opacity="0"><title>2026-12-07: Desktop app 2, CLI 0, Other 1</title></rect>
-<rect x="656.7" y="112" width="34.1" height="140" fill-opacity="0"><title>2026-12-08: Desktop app 2, CLI 0, Other 1</title></rect>
-<rect x="690.8" y="112" width="34.1" height="140" fill-opacity="0"><title>2026-12-09: Desktop app 2, CLI 0, Other 1</title></rect>
-<rect x="724.9" y="112" width="34.1" height="140" fill-opacity="0"><title>2026-12-10: Desktop app 2, CLI 0, Other 1</title></rect>
-<rect x="759.0" y="112" width="17.0" height="140" fill-opacity="0"><title>2026-12-11: Desktop app 2, CLI 0, Other 1</title></rect>
+<text x="776.0" y="272.0" fill="#6f6e69" text-anchor="end">Dec 12</text>
+<g class="gs-wipe"><path d="M60.0 246.8L515.6 112.0" fill="none" stroke="#2a6ddc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/><path d="M515.6 112.0L776.0 112.0" fill="none" stroke="#2a6ddc" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M60.0 252.0L515.6 252.0" fill="none" stroke="#e5642e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/><path d="M515.6 252.0L776.0 252.0" fill="none" stroke="#e5642e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M60.0 249.4L515.6 182.0" fill="none" stroke="#0d9683" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/><path d="M515.6 182.0L776.0 182.0" fill="none" stroke="#0d9683" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g class="gs-fade" style="animation-delay:1600ms"><line x1="320.4" x2="320.4" y1="96.0" y2="252.0" stroke="#6f6e69" stroke-width="1" stroke-dasharray="3 3"><title>2026-11-28: posted on r/mangapiracy</title></line><text x="326.4" y="100.0" fill="#52514e">posted on r/mangapiracy</text><line x1="320.4" x2="320.4" y1="96.0" y2="252.0" stroke="#6f6e69" stroke-width="1" stroke-dasharray="3 3"><title>2026-11-28: posted on r/coolgithubprojects</title></line><text x="314.4" y="100.0" fill="#52514e" text-anchor="end">posted on r/coolgithubprojects</text><line x1="385.5" x2="385.5" y1="112.0" y2="252.0" stroke="#6f6e69" stroke-width="1" stroke-dasharray="3 3"><title>2026-11-30: posted on r/BestGithubRepos</title></line></g>
+<g class="gs-fade" style="animation-delay:1600ms"><line x1="515.6" x2="515.6" y1="112.0" y2="252.0" stroke="#6f6e69" stroke-width="1"><title>Measured from 2026-12-04</title></line><text x="521.6" y="246.0" fill="#6f6e69" text-anchor="start" font-size="11" font-weight="400" stroke="#fcfcfb" stroke-width="3" paint-order="stroke">Measured from Dec 4</text><circle cx="776.0" cy="112.0" r="4" fill="#2a6ddc" stroke="#fcfcfb" stroke-width="2"><title>2026-12-12: Desktop app 2</title></circle><text x="768.0" y="122.0" fill="#0b0b0b" text-anchor="end" font-size="13" font-weight="600" stroke="#fcfcfb" stroke-width="3" paint-order="stroke">2</text><circle cx="776.0" cy="252.0" r="4" fill="#e5642e" stroke="#fcfcfb" stroke-width="2"><title>2026-12-12: CLI 0</title></circle><text x="768.0" y="242.0" fill="#0b0b0b" text-anchor="end" font-size="13" font-weight="600" stroke="#fcfcfb" stroke-width="3" paint-order="stroke">0</text><circle cx="776.0" cy="182.0" r="4" fill="#0d9683" stroke="#fcfcfb" stroke-width="2"><title>2026-12-12: Other 1</title></circle><text x="768.0" y="172.0" fill="#0b0b0b" text-anchor="end" font-size="13" font-weight="600" stroke="#fcfcfb" stroke-width="3" paint-order="stroke">1</text></g>
+<rect x="60.0" y="112" width="16.3" height="140" fill-opacity="0"><title>2026-11-20: Desktop app 0, CLI 0, Other 0 (estimated)</title></rect>
+<rect x="76.3" y="112" width="32.5" height="140" fill-opacity="0"><title>2026-11-21: Desktop app 0, CLI 0, Other 0 (estimated)</title></rect>
+<rect x="108.8" y="112" width="32.5" height="140" fill-opacity="0"><title>2026-11-22: Desktop app 0, CLI 0, Other 0 (estimated)</title></rect>
+<rect x="141.4" y="112" width="32.5" height="140" fill-opacity="0"><title>2026-11-23: Desktop app 0, CLI 0, Other 0 (estimated)</title></rect>
+<rect x="173.9" y="112" width="32.5" height="140" fill-opacity="0"><title>2026-11-24: Desktop app 1, CLI 0, Other 0 (estimated)</title></rect>
+<rect x="206.5" y="112" width="32.5" height="140" fill-opacity="0"><title>2026-11-25: Desktop app 1, CLI 0, Other 0 (estimated)</title></rect>
+<rect x="239.0" y="112" width="32.5" height="140" fill-opacity="0"><title>2026-11-26: Desktop app 1, CLI 0, Other 0 (estimated)</title></rect>
+<rect x="271.5" y="112" width="32.5" height="140" fill-opacity="0"><title>2026-11-27: Desktop app 1, CLI 0, Other 1 (estimated)</title></rect>
+<rect x="304.1" y="112" width="32.5" height="140" fill-opacity="0"><title>2026-11-28: Desktop app 1, CLI 0, Other 1 (estimated)</title></rect>
+<rect x="336.6" y="112" width="32.5" height="140" fill-opacity="0"><title>2026-11-29: Desktop app 1, CLI 0, Other 1 (estimated)</title></rect>
+<rect x="369.2" y="112" width="32.5" height="140" fill-opacity="0"><title>2026-11-30: Desktop app 1, CLI 0, Other 1 (estimated)</title></rect>
+<rect x="401.7" y="112" width="32.5" height="140" fill-opacity="0"><title>2026-12-01: Desktop app 2, CLI 0, Other 1 (estimated)</title></rect>
+<rect x="434.3" y="112" width="32.5" height="140" fill-opacity="0"><title>2026-12-02: Desktop app 2, CLI 0, Other 1 (estimated)</title></rect>
+<rect x="466.8" y="112" width="32.5" height="140" fill-opacity="0"><title>2026-12-03: Desktop app 2, CLI 0, Other 1 (estimated)</title></rect>
+<rect x="499.4" y="112" width="32.5" height="140" fill-opacity="0"><title>2026-12-04: Desktop app 2, CLI 0, Other 1</title></rect>
+<rect x="531.9" y="112" width="32.5" height="140" fill-opacity="0"><title>2026-12-05: Desktop app 2, CLI 0, Other 1</title></rect>
+<rect x="564.5" y="112" width="32.5" height="140" fill-opacity="0"><title>2026-12-06: Desktop app 2, CLI 0, Other 1</title></rect>
+<rect x="597.0" y="112" width="32.5" height="140" fill-opacity="0"><title>2026-12-07: Desktop app 2, CLI 0, Other 1</title></rect>
+<rect x="629.5" y="112" width="32.5" height="140" fill-opacity="0"><title>2026-12-08: Desktop app 2, CLI 0, Other 1</title></rect>
+<rect x="662.1" y="112" width="32.5" height="140" fill-opacity="0"><title>2026-12-09: Desktop app 2, CLI 0, Other 1</title></rect>
+<rect x="694.6" y="112" width="32.5" height="140" fill-opacity="0"><title>2026-12-10: Desktop app 2, CLI 0, Other 1</title></rect>
+<rect x="727.2" y="112" width="32.5" height="140" fill-opacity="0"><title>2026-12-11: Desktop app 2, CLI 0, Other 1</title></rect>
+<rect x="759.7" y="112" width="16.3" height="140" fill-opacity="0"><title>2026-12-12: Desktop app 2, CLI 0, Other 1</title></rect>
 </g>
 </svg>
