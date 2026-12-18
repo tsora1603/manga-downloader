@@ -5,7 +5,7 @@
 <rect x="0.5" y="0.5" width="799" height="299" rx="12" fill="#1a1a19" stroke="#33343a"/>
 <g font-family='"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif' font-size="11" fill="#c3c2b7" style="font-variant-numeric:tabular-nums">
 <text x="24" y="32" fill="#f0efec" font-size="16" font-weight="600">Downloads per day</text>
-<text x="24.0" y="50.0" fill="#a09f98" font-size="12">Estimated, spread over each release&apos;s live window (measured needs 14 days, have 12 days)</text>
+<text x="24.0" y="50.0" fill="#a09f98" font-size="12">Estimated, spread over each release&apos;s live window (measured needs 14 days, have 13 days)</text>
 <circle cx="565.2" cy="28.0" r="4" fill="#4189ea"/>
 <text x="575.2" y="32.0" fill="#c3c2b7" font-size="12">Desktop app</text>
 <circle cx="676.4" cy="28.0" r="4" fill="#dd5f2f"/>
@@ -17,11 +17,11 @@
 <line x1="60.0" x2="776.0" y1="112.0" y2="112.0" stroke="#2a2b2e"/>
 <text x="50.0" y="116.0" fill="#a09f98" text-anchor="end">1</text>
 <text x="60.0" y="272.0" fill="#a09f98">Nov 20</text>
-<text x="245.6" y="272.0" fill="#a09f98" text-anchor="middle">Nov 27</text>
-<text x="431.3" y="272.0" fill="#a09f98" text-anchor="middle">Dec 4</text>
-<text x="590.4" y="272.0" fill="#a09f98" text-anchor="middle">Dec 10</text>
-<text x="776.0" y="272.0" fill="#a09f98" text-anchor="end">Dec 17</text>
-<g class="gs-wipe"><path d="M60.0 246.5L86.5 241.8L749.5 241.8L776.0 242.9L776.0 252.0L749.5 252.0L86.5 252.0L60.0 252.0Z" fill="#4189ea" fill-opacity="0.18"/><path d="M60.0 246.5L86.5 241.8L749.5 241.8L776.0 242.9" fill="none" stroke="#4189ea" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M60.0 243.8L86.5 236.7L749.5 236.7L776.0 238.3L776.0 242.9L749.5 241.8L86.5 241.8L60.0 246.5Z" fill="#1c9f74" fill-opacity="0.18"/><path d="M60.0 243.8L86.5 236.7L749.5 236.7L776.0 238.3" fill="none" stroke="#1c9f74" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
-<g class="gs-fade" style="animation-delay:1600ms"><line x1="272.1" x2="272.1" y1="96.0" y2="252.0" stroke="#a09f98" stroke-width="1" stroke-dasharray="3 3"><title>2026-11-28: posted on r/mangapiracy</title></line><text x="278.1" y="100.0" fill="#c3c2b7">posted on r/mangapiracy</text><line x1="272.1" x2="272.1" y1="96.0" y2="252.0" stroke="#a09f98" stroke-width="1" stroke-dasharray="3 3"><title>2026-11-28: posted on r/coolgithubprojects</title></line><text x="266.1" y="100.0" fill="#c3c2b7" text-anchor="end">posted on r/coolgithubprojects</text><line x1="325.2" x2="325.2" y1="112.0" y2="252.0" stroke="#a09f98" stroke-width="1" stroke-dasharray="3 3"><title>2026-11-30: posted on r/BestGithubRepos</title></line></g>
+<text x="239.0" y="272.0" fill="#a09f98" text-anchor="middle">Nov 27</text>
+<text x="418.0" y="272.0" fill="#a09f98" text-anchor="middle">Dec 4</text>
+<text x="597.0" y="272.0" fill="#a09f98" text-anchor="middle">Dec 11</text>
+<text x="776.0" y="272.0" fill="#a09f98" text-anchor="end">Dec 18</text>
+<g class="gs-wipe"><path d="M60.0 246.7L85.6 242.1L750.4 242.1L776.0 244.4L776.0 252.0L750.4 252.0L85.6 252.0L60.0 252.0Z" fill="#4189ea" fill-opacity="0.18"/><path d="M60.0 246.7L85.6 242.1L750.4 242.1L776.0 244.4" fill="none" stroke="#4189ea" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M60.0 244.1L85.6 237.2L750.4 237.2L776.0 240.6L776.0 244.4L750.4 242.1L85.6 242.1L60.0 246.7Z" fill="#1c9f74" fill-opacity="0.18"/><path d="M60.0 244.1L85.6 237.2L750.4 237.2L776.0 240.6" fill="none" stroke="#1c9f74" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g class="gs-fade" style="animation-delay:1600ms"><line x1="264.6" x2="264.6" y1="96.0" y2="252.0" stroke="#a09f98" stroke-width="1" stroke-dasharray="3 3"><title>2026-11-28: posted on r/mangapiracy</title></line><text x="270.6" y="100.0" fill="#c3c2b7">posted on r/mangapiracy</text><line x1="264.6" x2="264.6" y1="96.0" y2="252.0" stroke="#a09f98" stroke-width="1" stroke-dasharray="3 3"><title>2026-11-28: posted on r/coolgithubprojects</title></line><text x="258.6" y="100.0" fill="#c3c2b7" text-anchor="end">posted on r/coolgithubprojects</text><line x1="315.7" x2="315.7" y1="112.0" y2="252.0" stroke="#a09f98" stroke-width="1" stroke-dasharray="3 3"><title>2026-11-30: posted on r/BestGithubRepos</title></line></g>
 </g>
 </svg>
